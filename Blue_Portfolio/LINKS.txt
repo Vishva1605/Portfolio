@@ -1,0 +1,14 @@
+LINKED IN : https://www.linkedin.com/in/vishva-k-s/
+GITHUB    : https://github.com/Vishva1605
+PORJCT LINKS :
+1. https://github.com/Vishva1605/Smart_Attendance_System_Using_FaceRecognition
+2. https://github.com/Vishva1605/Face_Detection_Using_OpenCV
+3. https://github.com/Vishva1605/Code_Typer
+4. https://github.com/Vishva1605/ThirdEye
+  ->WEB PROJECTS
+	1. https://github.com/Vishva1605/Web-Projects/tree/main/Calculator
+	2. https://github.com/Vishva1605/Web-Projects/tree/main/Library-Management-System
+	3. https://github.com/Vishva1605/Web-Projects/tree/main/Login-Page
+JAVA PRACTICED : https://github.com/Vishva1605/Java 
+DSA PRACTICED : https://github.com/Vishva1605/Data_Structures
+JAVA MINI PROJECT IN TERMINAL : https://github.com/Vishva1605/Java/tree/main/Projects
