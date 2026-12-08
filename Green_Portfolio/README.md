@@ -4,11 +4,11 @@ A modern personal portfolio website for Vishva K S, a Java-focused developer and
 
 ## Live Demo
 
-[View Portfolio](https://vishva1605.github.io/Portfolio/Green_Portfolio/)
+[View Portfolio](https://vishva1605.github.io/Portfolios/Green_Portfolio/)
 
 ## Repository
 
-[github.com/Vishva1605/Portfolio](https://github.com/Vishva1605/Portfolio)
+[github.com/Vishva1605/Portfolios](https://github.com/Vishva1605/Portfolios)
 
 ## Features
 
@@ -49,15 +49,15 @@ A modern personal portfolio website for Vishva K S, a Java-focused developer and
 Clone the repository:
 
 ```bash
-git clone https://github.com/Vishva1605/Portfolio.git
-cd Portfolio
+git clone https://github.com/Vishva1605/Portfolios.git
+cd Portfolios/Green_Portfolio
 ```
 
 Open `index.html` in your browser.
 
 ## GitHub Pages Deployment
 
-This portfolio is designed to be hosted directly from the repository root.
+This portfolio is hosted inside the `Green_Portfolio/` subfolder of the `Portfolios` repository.
 
 Use these GitHub Pages settings:
 
@@ -71,7 +71,7 @@ Folder: / (root)
 After saving, the green portfolio will be available at:
 
 ```text
-https://vishva1605.github.io/Portfolio/Green_Portfolio/
+https://vishva1605.github.io/Portfolios/Green_Portfolio/
 ```
 
 ## Contact
