@@ -4,13 +4,13 @@ This repository hosts two static portfolio versions for Vishva K S using GitHub 
 
 ## Live URLs
 
-- Landing page: https://vishva1605.github.io/Portfolios/
-- Blue portfolio: https://vishva1605.github.io/Portfolios/Blue_Portfolio/
-- Green portfolio: https://vishva1605.github.io/Portfolios/Green_Portfolio/
+- Landing page: https://vishva1605.github.io/Portfolio/
+- Blue portfolio: https://vishva1605.github.io/Portfolio/Blue_Portfolio/
+- Green portfolio: https://vishva1605.github.io/Portfolio/Green_Portfolio/
 
 ## Repository
 
-- [github.com/Vishva1605/Portfolios](https://github.com/Vishva1605/Portfolios)
+- [github.com/Vishva1605/Portfolio](https://github.com/Vishva1605/Portfolio)
 
 ## Project Structure
 

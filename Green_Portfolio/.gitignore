@@ -1,10 +1,20 @@
-# OS and editor files
+# OS generated files
 .DS_Store
 Thumbs.db
+Desktop.ini
 desktop.ini
 
-# Temporary files
+# Editor / IDE directories
+.idea/
+*.iml
+.vscode/
+
+# Dependencies & Environment
+node_modules/
+.env
+.env.*
+
+# Temporary & Log files
 *.tmp
 *.temp
 *.log
-
